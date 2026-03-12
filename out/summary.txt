@@ -1,0 +1,1 @@
+{'count': 3, 'hosts': defaultdict(<class 'int'>, {'foo.example.com': 3})}
